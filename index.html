@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Yassine</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+      }
+
+      header {
+        background-color: #222;
+        padding: 15px;
+      }
+
+      nav ul {
+        list-style: none;
+        text-align: center;
+        padding: 0;
+        margin: 0;
+      }
+
+      nav ul li {
+        display: inline;
+        margin: 0 15px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+
+      main {
+        padding: 20px;
+      }
+
+      section {
+        background: white;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      h2 {
+        color: #333;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid #333;
+      }
+
+      th,
+      td {
+        padding: 10px;
+        text-align: center;
+      }
+
+      form input,
+      form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+      }
+
+      button {
+        margin-top: 10px;
+        padding: 10px;
+        background-color: #222;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+
+      footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HOME -->
+      <section id="home">
+        <h2>Welcome</h2>
+        <p>Welcome to my personal portfolio website.</p>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          My name is Yassine Benmbarek, I am a student at GomyCode and I am
+          learning web development.
+        </p>
+
+        <!-- VIDEO -->
+        <video width="300" controls>
+          <source src="intro.mp4" type="video/mp4" />
+          Your browser does not support video.
+        </video>
+      </section>
+
+      <!-- WORK -->
+      <section id="work">
+        <h2>My Work</h2>
+
+        <ul>
+          <li>Library Management Project</li>
+          <li>Personal Portfolio</li>
+          <li>Communication Application</li>
+        </ul>
+
+        <!-- TABLE -->
+        <table>
+          <tr>
+            <th>Project</th>
+            <th>Technology</th>
+          </tr>
+          <tr>
+            <td>Portfolio</td>
+            <td>HTML</td>
+          </tr>
+          <tr>
+            <td>Library Project</td>
+            <td>HTML / CSS</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- RESUME -->
+      <section id="resume">
+        <h2>Resume</h2>
+        <p>Baccalaureate in Computer Science - 2025</p>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+          <label>Name:</label>
+          <input type="text" required />
+
+          <label>Email:</label>
+          <input type="email" required />
+
+          <label>Message:</label>
+          <textarea rows="4"></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2025 Yassine Benmbarek</p>
+    </footer>
+  </body>
+</html>
